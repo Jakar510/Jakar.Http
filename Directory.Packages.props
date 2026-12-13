@@ -4,22 +4,22 @@
     <CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Jakar.ErrorOr" Version="10.2.0" />
+    <PackageVersion Include="Jakar.ErrorOr" Version="11.1.0" />
     <PackageVersion Include="CommunityToolkit.Diagnostics" Version="8.4.2" />
-    <PackageVersion Include="Jakar.Collections" Version="10.1.0" />
-    <PackageVersion Include="Jakar.Core" Version="10.1.0" />
-    <PackageVersion Include="Jakar.Logging" Version="10.3.0" />
+    <PackageVersion Include="Jakar.Collections" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Core" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Logging" Version="11.1.0" />
     <PackageVersion Include="OneOf" Version="3.0.271" />
     <PackageVersion Include="ZLinq" Version="1.6.1" />
-    <PackageVersion Include="Jakar.Files" Version="10.2.0" />
+    <PackageVersion Include="Jakar.Files" Version="11.1.0" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="NUnit" Version="5.0.0" />
     <PackageVersion Include="NUnit.Analyzers" Version="4.15.0" />
-    <PackageVersion Include="NUnit3TestAdapter" Version="6.3.1" />
+    <PackageVersion Include="NUnit3TestAdapter" Version="6.4.0" />
   </ItemGroup>
 </Project>
