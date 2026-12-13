@@ -6,12 +6,12 @@
   <ItemGroup>
     <PackageVersion Include="Jakar.ErrorOr" Version="11.1.0" />
     <PackageVersion Include="CommunityToolkit.Diagnostics" Version="8.4.2" />
-    <PackageVersion Include="Jakar.Collections" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Collections" Version="11.1.1" />
     <PackageVersion Include="Jakar.Core" Version="11.1.0" />
-    <PackageVersion Include="Jakar.Logging" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Logging" Version="11.1.1" />
     <PackageVersion Include="OneOf" Version="3.0.271" />
     <PackageVersion Include="ZLinq" Version="1.6.1" />
-    <PackageVersion Include="Jakar.Files" Version="11.1.0" />
+    <PackageVersion Include="Jakar.Files" Version="11.1.1" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
